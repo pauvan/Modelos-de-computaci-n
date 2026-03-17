@@ -12,11 +12,11 @@
 
   <style>
     body {
-      background-color: #fff0f7;
+      background-color: #fffcfd;
       min-height: 100vh;
     }
     header.app-header {
-      background: linear-gradient(135deg, #e91e8c, #ff6eb4);
+      background: linear-gradient(135deg, #e91e8ecb, #ff6eb4);
       padding: 18px 30px;
       color: white;
       font-size: 26px;
@@ -149,7 +149,7 @@
         </div>
       </div>
 
-      <!-- TABLA 2: Nombre + Descripción -->
+      <!-- TABLA 2: Nombre y Descripción -->
       <div id="vista-tabla2" class="table-wrapper d-none">
         <h4 class="mb-4" style="color:#a0005a;">
           <i class="bi bi-card-text me-2"></i>Productos — Nombre y Descripción
